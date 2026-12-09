@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CLASSIC RESTORATION LAB — 대리석 · 타일 수리 보수 교체 설치</title>
-  <meta name="description" content="깨진 대리석 수리, 크랙 보수, 찍힘 복원부터 현관·욕실·주방 타일 부분 교체 및 신규 설치까지. 전체 철거 없는 정밀 석재 복원 스튜디오. 서울·경기·인천 출장 010-8145-5425">
-  <meta name="keywords" content="대리석수리, 대리석보수, 대리석교체, 대리석설치, 타일수리, 타일보수, 타일교체, 타일설치, 깨진대리석복원, 대리석크랙보수, 천연대리석보수, 인조대리석수리, 싱크대상판수리, 아트월타일교체, 현관타일보수, 욕실타일부분교체, 클래식복원연구소">
+  <title>MYHOME REPAIR MARBLE & TILE — 마이홈 리페어 대리석 타일 수리 보수 교체 설치</title>
+  <meta name="description" content="깨진 대리석 수리, 크랙 보수, 찍힘 복원부터 현관·욕실·주방 타일 부분 교체 및 신규 설치까지. 전체 철거 없는 정밀 석재 복원 스튜디오. 서울·경기·인천 출장 견적 안내.">
+  <meta name="keywords" content="대리석수리, 대리석보수, 대리석교체, 대리석설치, 타일수리, 타일보수, 타일교체, 타일설치, 깨진대리석복원, 대리석크랙보수, 천연대리석보수, 인조대리석수리, 싱크대상판수리, 아트월타일교체, 현관타일보수, 욕실타일부분교체, 마이홈리페어대리석타일">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://organiccej.github.io/marble/">
 
@@ -16,12 +16,12 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="CLASSIC RESTORATION LAB — 대리석 · 타일 수리 보수 교체 설치">
-  <meta property="og:description" content="전체 교체 없는 정밀 석재 복원 및 타일 부분 교체 스튜디오. 서울·경기·인천 출장 문의.">
+  <meta property="og:title" content="MYHOME REPAIR — 마이홈 리페어 대리석 타일">
+  <meta property="og:description" content="대리석 · 타일 수리, 보수, 부분 교체, 신규 설치. 사진 한 장으로 받는 비대면 정밀 견적 안내.">
   <meta property="og:image" content="https://organiccej.github.io/marble/assets/og-thumb.jpg">
   <meta property="og:url" content="https://organiccej.github.io/marble/">
 
-  <!-- Pretendard & Inter 폰트 -->
+  <!-- Pretendard 폰트 -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
 
@@ -30,10 +30,9 @@
   {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
-    "name": "클래식 복원 연구소 (CLASSIC RESTORATION LAB)",
+    "name": "마이홈 리페어 대리석 타일 (MYHOME REPAIR MARBLE & TILE)",
     "description": "서울, 경기, 인천 전 지역 대리석 수리, 대리석 크랙 보수, 천연·인조대리석 복원, 타일 부분 교체 및 신규 설치 전문",
     "url": "https://organiccej.github.io/marble/",
-    "telephone": "+82-10-8145-5425",
     "areaServed": ["서울특별시", "경기도", "인천광역시"],
     "knowsAbout": [
       "대리석 수리",
@@ -54,14 +53,13 @@
       --ink-sub: #555555;
       --ink-mute: #8e8e8e;
       --line: #e5e5e5;
-      --line-dark: #111111;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      border-radius: 0 !important; /* 젠틀몬스터 시그니처 직각 엣지 */
+      border-radius: 0 !important;
     }
 
     html {
@@ -91,7 +89,7 @@
       left: 0;
       right: 0;
       height: 56px;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
       display: flex;
@@ -104,8 +102,15 @@
     .gnb-brand {
       font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
+    }
+
+    .gnb-brand span {
+      font-weight: 400;
+      color: var(--ink-sub);
+      margin-left: 6px;
+      font-size: 12px;
     }
 
     .gnb-menu {
@@ -118,23 +123,24 @@
     }
 
     .gnb-menu a:hover {
-      opacity: 0.5;
+      opacity: 0.45;
     }
 
     .gnb-cta {
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 600;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
       border-bottom: 1px solid var(--ink);
       padding-bottom: 2px;
     }
 
-    /* 2. 에디토리얼 히어로 (풀스크린 여백 & 오브제 비주얼) */
+    /* 2. 에디토리얼 히어로 */
     .hero {
       padding-top: 56px;
-      min-height: 92vh;
+      min-height: 90vh;
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.05fr 0.95fr;
       border-bottom: 1px solid var(--line);
     }
 
@@ -158,10 +164,10 @@
       position: absolute;
       bottom: 20px;
       left: 24px;
-      font-size: 11px;
-      letter-spacing: 0.12em;
+      font-size: 10px;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.9);
       padding: 6px 10px;
       color: var(--ink);
     }
@@ -179,15 +185,15 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--ink-mute);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .hero-title {
-      font-size: clamp(28px, 3.6vw, 46px);
+      font-size: clamp(26px, 3.4vw, 44px);
       font-weight: 300;
-      line-height: 1.24;
+      line-height: 1.26;
       letter-spacing: -0.03em;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .hero-title strong {
@@ -197,9 +203,9 @@
     .hero-desc {
       font-size: 14px;
       color: var(--ink-sub);
-      max-width: 400px;
+      max-width: 420px;
       line-height: 1.8;
-      margin-bottom: 44px;
+      margin-bottom: 40px;
     }
 
     .action-row {
@@ -219,6 +225,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       border: 1px solid var(--ink);
+      cursor: pointer;
       transition: all 0.25s ease;
     }
 
@@ -265,9 +272,9 @@
       font-weight: 600;
     }
 
-    /* 3. 섹션 공통 헤더 */
+    /* 3. 섹션 공통 */
     .section-wrap {
-      padding: 110px 32px;
+      padding: 108px 32px;
       border-bottom: 1px solid var(--line);
     }
 
@@ -294,10 +301,10 @@
     .section-head p {
       font-size: 13px;
       color: var(--ink-sub);
-      max-width: 420px;
+      max-width: 440px;
     }
 
-    /* 4. 4대 핵심 시공 그리드 (헤어라인 1px 룩북 그리드) */
+    /* 4. 4대 핵심 시공 그리드 */
     .service-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -360,7 +367,7 @@
       color: var(--ink-mute);
     }
 
-    /* 5. ARCHIVE : 시공 전/후 비교 룩북 갤러리 */
+    /* 5. ARCHIVE (BEFORE & AFTER) */
     .archive-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -438,71 +445,174 @@
       margin-top: 8px;
     }
 
-    /* 6. PROCESS & COMPARISON (미니멀 인덱스 테이블) */
-    .split-layout {
+    /* 6. 상담하는 방법 & 견적 보는 방법 (에디토리얼 2단 스플릿) */
+    .guide-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 64px;
+      gap: 56px;
     }
 
-    .spec-table {
-      width: 100%;
-      border-collapse: collapse;
+    .guide-box {
       border-top: 1px solid var(--ink);
+      padding-top: 28px;
     }
 
-    .spec-table th,
-    .spec-table td {
-      padding: 18px 12px;
-      text-align: left;
-      border-bottom: 1px solid var(--line);
-      font-size: 13px;
+    .guide-box h3 {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
     }
 
-    .spec-table th {
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-mute);
-      font-weight: 600;
-    }
-
-    .spec-table td.emphasis {
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .process-list {
-      border-top: 1px solid var(--ink);
-    }
-
-    .process-row {
+    .guide-step {
       display: grid;
-      grid-template-columns: 72px 1fr;
-      padding: 20px 0;
+      grid-template-columns: 64px 1fr;
+      padding: 18px 0;
       border-bottom: 1px solid var(--line);
       align-items: baseline;
     }
 
-    .process-step {
+    .guide-num {
       font-size: 11px;
       font-weight: 600;
       letter-spacing: 0.12em;
       color: var(--ink-mute);
     }
 
-    .process-row h4 {
+    .guide-step h4 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .guide-step p {
+      font-size: 13px;
+      color: var(--ink-sub);
+      line-height: 1.7;
+    }
+
+    /* 7. 견적 적어두기 (인터랙티브 룩북 메모 & 원클릭 복사/전송) */
+    .memo-section {
+      background: var(--surface);
+    }
+
+    .memo-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .memo-guide-list {
+      border-top: 1px solid var(--ink);
+    }
+
+    .memo-guide-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .memo-guide-item span {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--ink-mute);
+      margin-bottom: 4px;
+    }
+
+    .memo-guide-item strong {
+      display: block;
       font-size: 15px;
       font-weight: 600;
       margin-bottom: 4px;
     }
 
-    .process-row p {
+    .memo-guide-item p {
       font-size: 13px;
       color: var(--ink-sub);
     }
 
-    /* 7. SERVICE AREA (서울 · 경기 · 인천) */
+    .memo-card {
+      background: #ffffff;
+      border: 1px solid var(--ink);
+      padding: 40px;
+    }
+
+    .memo-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+
+    .memo-card-head span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .memo-card-head small {
+      font-size: 11px;
+      color: var(--ink-mute);
+    }
+
+    .field-group {
+      margin-bottom: 20px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .field-group input:focus,
+    .field-group select:focus,
+    .field-group textarea:focus {
+      border-color: var(--ink);
+    }
+
+    .preview-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 18px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--ink);
+      white-space: pre-line;
+      margin-bottom: 20px;
+    }
+
+    .copy-status {
+      font-size: 12px;
+      color: var(--ink);
+      margin-top: 10px;
+      min-height: 18px;
+      font-weight: 500;
+    }
+
+    /* 8. SERVICE COVERAGE */
     .region-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -525,27 +635,7 @@
       line-height: 1.9;
     }
 
-    /* 8. EDITORIAL INQUIRY & FOOTER */
-    .inquiry-band {
-      padding: 120px 32px;
-      background: var(--surface);
-      text-align: center;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .inquiry-band h2 {
-      font-size: clamp(24px, 3vw, 38px);
-      font-weight: 300;
-      letter-spacing: -0.025em;
-      margin-bottom: 16px;
-    }
-
-    .inquiry-band p {
-      font-size: 14px;
-      color: var(--ink-sub);
-      margin-bottom: 36px;
-    }
-
+    /* FOOTER */
     .footer {
       padding: 48px 32px;
       display: flex;
@@ -562,7 +652,7 @@
       letter-spacing: 0.08em;
     }
 
-    /* 모바일 하단 미니멀 액션 바 */
+    /* 모바일 하단 바 */
     .mobile-bar {
       display: none;
       position: fixed;
@@ -582,7 +672,7 @@
       justify-content: center;
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
     }
 
     .mobile-bar a:first-child {
@@ -592,19 +682,19 @@
 
     @media (max-width: 1024px) {
       .hero { grid-template-columns: 1fr; }
-      .hero-visual { border-right: none; border-bottom: 1px solid var(--line); height: 52vh; }
+      .hero-visual { border-right: none; border-bottom: 1px solid var(--line); height: 50vh; }
       .hero-copy { padding: 48px 24px; }
       .service-grid { grid-template-columns: repeat(2, 1fr); }
       .archive-grid { grid-template-columns: 1fr; }
-      .split-layout { grid-template-columns: 1fr; gap: 48px; }
+      .guide-grid, .memo-layout { grid-template-columns: 1fr; gap: 40px; }
     }
 
     @media (max-width: 640px) {
       .gnb { padding: 0 20px; }
       .gnb-menu { display: none; }
       .section-wrap { padding: 72px 20px; }
-      .service-grid { grid-template-columns: 1fr; }
-      .region-grid { grid-template-columns: 1fr; }
+      .service-grid, .region-grid { grid-template-columns: 1fr; }
+      .memo-card { padding: 24px; }
       .mobile-bar { display: flex; }
     }
   </style>
@@ -613,52 +703,53 @@
 
   <!-- GNB -->
   <nav class="gnb">
-    <a href="#" class="gnb-brand">CLASSIC RESTORATION LAB</a>
+    <a href="#" class="gnb-brand">MYHOME REPAIR <span>마이홈 리페어 대리석 타일</span></a>
     <div class="gnb-menu">
       <a href="#services">Services</a>
       <a href="#archive">Archive</a>
-      <a href="#process">Process</a>
+      <a href="#guide">How to Consult</a>
+      <a href="#estimate-memo">Estimate Note</a>
       <a href="#coverage">Coverage</a>
     </div>
-    <a href="tel:010-8145-5425" class="gnb-cta">010.8145.5425</a>
+    <a href="#estimate-memo" class="gnb-cta">ESTIMATE GUIDE</a>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
     <div class="hero-visual">
-      <img src="assets/hero-marble.jpg" alt="천연 대리석 크랙 복원 및 표면 연마 디테일">
-      <span class="hero-visual-caption">FIG 01. STONE & TILE RESTORATION STUDIO</span>
+      <img src="assets/hero-marble.jpg" alt="마이홈 리페어 대리석 타일 표면 복원 및 시공">
+      <span class="hero-visual-caption">MYHOME REPAIR — MARBLE & TILE RESTORATION STUDIO</span>
     </div>
 
     <div class="hero-copy">
       <div>
-        <div class="eyebrow">MARBLE & TILE — REPAIR · RESTORATION · REPLACEMENT · INSTALLATION</div>
+        <div class="eyebrow">MYHOME REPAIR MARBLE & TILE</div>
         <h1 class="hero-title">
-          대리석과 타일의 결을<br>
-          <strong>원형 그대로 복원하고<br>정밀하게 교체합니다.</strong>
+          마이홈 리페어 대리석 타일<br>
+          <strong>수리 · 보수 · 교체 · 설치</strong>
         </h1>
         <p class="hero-desc">
-          깨지고 갈라진 대리석 수리·크랙 보수부터 단종된 현관·욕실 타일 부분 교체, 신규 석재 설치까지. 불필요한 전체 철거 없이 공간의 완성도를 되살립니다.
+          깨지고 갈라진 천연·인조대리석 수리와 크랙 보수부터 단종된 현관·욕실 타일 부분 교체, 신규 석재 설치까지. 불필요한 전체 철거 없이 사진 진단만으로 정확한 시공 방향과 견적을 안내합니다.
         </p>
 
         <div class="action-row">
-          <a href="tel:010-8145-5425" class="btn-editorial solid">DIRECT CALL — 010.8145.5425</a>
-          <a href="sms:010-8145-5425?body=안녕하세요.%20대리석/타일%20수리·교체%20견적%20문의드립니다.%20(파손%20부위%20사진%20첨부)" class="btn-editorial ghost">PHOTO ESTIMATE (SMS)</a>
+          <a href="#guide" class="btn-editorial solid">상담 · 견적 보는 방법</a>
+          <a href="#estimate-memo" class="btn-editorial ghost">견적 내용 적어두기</a>
         </div>
       </div>
 
       <div class="hero-meta">
         <div class="meta-block">
-          <span>AREA</span>
+          <span>SERVICE AREA</span>
           <strong>서울 · 경기 · 인천 출장</strong>
         </div>
         <div class="meta-block">
-          <span>TECHNIQUE</span>
-          <strong>현장 정밀 조색 · 무분진 컷팅</strong>
+          <span>DIAGNOSIS</span>
+          <strong>사진 기반 비대면 사전 진단</strong>
         </div>
         <div class="meta-block">
-          <span>DOCUMENT</span>
-          <strong>세금계산서 · 견적서 발행</strong>
+          <span>WORK SCOPE</span>
+          <strong>복원 보수 · 부분 교체 · 신규 설치</strong>
         </div>
       </div>
     </div>
@@ -672,7 +763,7 @@
           <div class="eyebrow">01 — SCOPE OF WORK</div>
           <h2>대리석 · 타일 수리 보수 교체 설치</h2>
         </div>
-        <p>석재의 물성과 파손 깊이를 진단한 뒤, 레진 조색 복원과 정밀 부분 교체 중 가장 합리적인 공법을 적용합니다.</p>
+        <p>자재의 물성과 파손 깊이를 먼저 판독한 뒤, 레진 조색 복원과 정밀 부분 교체 중 현장에 가장 알맞은 방식을 제안합니다.</p>
       </div>
 
       <div class="service-grid">
@@ -693,7 +784,7 @@
           <div>
             <div class="cell-index">02 / TILE REPLACEMENT</div>
             <h3>파손 타일 부분 교체<br>및 들뜸 재시공</h3>
-            <p>복원이 불가한 완파 타일이나 배부름 현상이 생긴 타일만 주변 손상 없이 정밀 컷팅하여 새 타일로 교체합니다.</p>
+            <p>복원이 어려운 완파 타일이나 배부름 현상이 생긴 타일만 주변 손상 없이 정밀 컷팅하여 새 타일로 교체합니다.</p>
           </div>
           <ul class="spec-list">
             <li>현관 폴리싱 · 포세린 타일 부분 교체</li>
@@ -719,7 +810,7 @@
           <div>
             <div class="cell-index">04 / COMMERCIAL & DEFECT</div>
             <h3>입주 전 하자보수<br>및 상업공간 원상복구</h3>
-            <p>이사·운반 중 발생한 찍힘 파손 복원부터 호텔, 은행, 매장 야간 예약 시공까지 신속히 처리합니다.</p>
+            <p>이사·운반 중 발생한 찍힘 파손 복원부터 호텔, 은행, 매장 야간 예약 시공 및 세금계산서 발행까지 지원합니다.</p>
           </div>
           <ul class="spec-list">
             <li>입주 · 퇴거 시 석재 원상복구</li>
@@ -731,26 +822,26 @@
     </div>
   </section>
 
-  <!-- 02. ARCHIVE (BEFORE & AFTER) -->
+  <!-- 02. ARCHIVE -->
   <section class="section-wrap" id="archive">
     <div class="section-inner">
       <div class="section-head">
         <div>
           <div class="eyebrow">02 — RESTORATION ARCHIVE</div>
-          <h2>현장 복원 및 부분 교체 기록</h2>
+          <h2>시공 전 · 후 아카이브</h2>
         </div>
-        <p>전체 철거 대신 파손 부위만 정밀하게 복원·교체한 실제 작업 아카이브입니다.</p>
+        <p>전체 철거 대신 파손 부위만 정밀하게 복원하거나 부분 교체한 실제 작업 기록입니다.</p>
       </div>
 
       <div class="archive-grid">
         <article class="archive-item">
           <div class="archive-pair">
             <div class="img-frame">
-              <img src="assets/case1-before.jpg" alt="대리석 깨짐 수리 전">
+              <img src="assets/case1-before.jpg" alt="천연대리석 바닥 깨짐 수리 전">
               <span class="img-tag">BEFORE</span>
             </div>
             <div class="img-frame">
-              <img src="assets/case1-after.jpg" alt="대리석 깨짐 수리 후">
+              <img src="assets/case1-after.jpg" alt="천연대리석 바닥 깨짐 수리 후">
               <span class="img-tag after">AFTER</span>
             </div>
           </div>
@@ -764,11 +855,11 @@
         <article class="archive-item">
           <div class="archive-pair">
             <div class="img-frame">
-              <img src="assets/case2-before.jpg" alt="현관 타일 부분 교체 전">
+              <img src="assets/case2-before.jpg" alt="현관 포세린 타일 부분 교체 전">
               <span class="img-tag">BEFORE</span>
             </div>
             <div class="img-frame">
-              <img src="assets/case2-after.jpg" alt="현관 타일 부분 교체 후">
+              <img src="assets/case2-after.jpg" alt="현관 포세린 타일 부분 교체 후">
               <span class="img-tag after">AFTER</span>
             </div>
           </div>
@@ -782,11 +873,11 @@
         <article class="archive-item">
           <div class="archive-pair">
             <div class="img-frame">
-              <img src="assets/case3-before.jpg" alt="싱크대 상판 대리석 보수 전">
+              <img src="assets/case3-before.jpg" alt="주방 인조대리석 상판 보수 전">
               <span class="img-tag">BEFORE</span>
             </div>
             <div class="img-frame">
-              <img src="assets/case3-after.jpg" alt="싱크대 상판 대리석 보수 후">
+              <img src="assets/case3-after.jpg" alt="주방 인조대리석 상판 보수 후">
               <span class="img-tag after">AFTER</span>
             </div>
           </div>
@@ -800,77 +891,156 @@
     </div>
   </section>
 
-  <!-- 03. COMPARISON & PROCESS -->
-  <section class="section-wrap" id="process">
-    <div class="section-inner split-layout">
-      <div>
-        <div class="eyebrow">03 — EFFICIENCY</div>
-        <h2 style="font-size: 24px; font-weight: 400; margin-bottom: 32px;">전체 철거 대비 정밀 복원 비교</h2>
-        <table class="spec-table">
-          <thead>
-            <tr>
-              <th>항목</th>
-              <th>일반 전체 교체</th>
-              <th>클래식 복원 연구소</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>비용 구조</td>
-              <td>철거·폐기물·전체 자재비</td>
-              <td class="emphasis">파손 구역 집중 시공 (비용 절감)</td>
-            </tr>
-            <tr>
-              <td>소요 시간</td>
-              <td>철거 및 양생 최소 2~4일</td>
-              <td class="emphasis">평균 2~4시간 내 당일 완료</td>
-            </tr>
-            <tr>
-              <td>분진 · 소음</td>
-              <td>공간 전체 분진 확산</td>
-              <td class="emphasis">집진기 연동 최소 분진 작업</td>
-            </tr>
-            <tr>
-              <td>단종 자재</td>
-              <td>동일 자재 부재 시 전체 철거</td>
-              <td class="emphasis">현장 조색 및 유사 패턴 매칭</td>
-            </tr>
-          </tbody>
-        </table>
+  <!-- 03. 상담하는 방법 & 견적 보는 방법 -->
+  <section class="section-wrap" id="guide">
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">03 — CONSULTATION & ESTIMATE GUIDE</div>
+          <h2>상담하는 방법 · 견적 보는 방법</h2>
+        </div>
+        <p>방문 출장 전, 아래 순서대로 사진과 기본 정보만 남겨주시면 불필요한 추가 비용 없이 정확한 견적을 확인하실 수 있습니다.</p>
       </div>
 
-      <div>
-        <div class="eyebrow">04 — WORKFLOW</div>
-        <h2 style="font-size: 24px; font-weight: 400; margin-bottom: 32px;">사진 견적 및 출장 프로세스</h2>
-        <div class="process-list">
-          <div class="process-row">
-            <span class="process-step">STEP 01</span>
+      <div class="guide-grid">
+        <!-- 왼쪽: 상담하는 방법 -->
+        <div class="guide-box">
+          <h3>A. 상담하는 방법 (사진 촬영 가이드)</h3>
+          <div class="guide-step">
+            <span class="guide-num">POINT 01</span>
             <div>
-              <h4>파손 부위 사진 전송</h4>
-              <p>전체 구도와 근접 사진 2~3장을 문자로 보내주시면 소재와 공법을 즉시 판독합니다.</p>
+              <h4>전체 구도 사진 1장</h4>
+              <p>파손되거나 시공할 대리석·타일이 공간의 어느 위치(거실, 현관, 주방 상판, 욕실 등)에 있는지 보이도록 한 걸음 떨어져서 촬영합니다.</p>
             </div>
           </div>
-          <div class="process-row">
-            <span class="process-step">STEP 02</span>
+          <div class="guide-step">
+            <span class="guide-num">POINT 02</span>
             <div>
-              <h4>공법 진단 및 확정 견적</h4>
-              <p>수리·보수가 유리한지 부분 교체가 나은지 진단 후 투명한 견적을 안내합니다.</p>
+              <h4>파손 부위 근접 사진 1~2장</h4>
+              <p>깨진 깊이, 크랙 길이, 표면의 무늬(결)와 광택 정도가 선명하게 보이도록 가까이에서 촬영합니다.</p>
             </div>
           </div>
-          <div class="process-row">
-            <span class="process-step">STEP 03</span>
+          <div class="guide-step">
+            <span class="guide-num">POINT 03</span>
             <div>
-              <h4>현장 보양 및 정밀 시공</h4>
-              <p>주변 보양 후 특수 레진 조색 성형 또는 정밀 컷팅 교체를 진행합니다.</p>
+              <h4>여분 자재 유무 확인 (교체 희망 시)</h4>
+              <p>타일 부분 교체를 원하시는 경우, 기존 여분 타일 보유 여부와 타일 한 장의 가로×세로 크기(예: 600×600mm)를 알려주시면 더욱 정확합니다.</p>
             </div>
           </div>
-          <div class="process-row">
-            <span class="process-step">STEP 04</span>
+        </div>
+
+        <!-- 오른쪽: 견적 보는 방법 -->
+        <div class="guide-box">
+          <h3>B. 견적 보는 방법 (산출 기준 안내)</h3>
+          <div class="guide-step">
+            <span class="guide-num">RULE 01</span>
             <div>
-              <h4>광택 · 단차 최종 검수</h4>
-              <p>고객님과 함께 복원도와 수평을 확인한 뒤 사후 관리 요령을 안내합니다.</p>
+              <h4>수리·보수 vs 부분 교체 공법 판정</h4>
+              <p>보내주신 사진을 토대로 레진 조색 복원이 유리한지, 파손된 장수만 컷팅해 부분 교체하는 것이 내구성이 좋은지 먼저 판정해 드립니다.</p>
             </div>
           </div>
+          <div class="guide-step">
+            <span class="guide-num">RULE 02</span>
+            <div>
+              <h4>파손 면적 · 개수 · 난이도별 산출</h4>
+              <p>크랙 길이, 찍힘 개수, 교체할 타일 장수, 연마 광택 작업 포함 여부에 따라 작업 소요 시간과 확정 견적이 산출됩니다.</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <span class="guide-num">RULE 03</span>
+            <div>
+              <h4>사전 확정 견적 후 일정 조율</h4>
+              <p>안내받으신 예상 견적과 시공 방식을 확인하신 뒤, 원하시는 날짜와 시간대에 맞춰 서울·경기·인천 전 지역 방문 일정을 확정합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. 견적 적어두기 템플릿 -->
+  <section class="section-wrap memo-section" id="estimate-memo">
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">04 — ESTIMATE TEMPLATE</div>
+          <h2>견적 적어두기 (상담 문의 양식)</h2>
+        </div>
+        <p>아래 4가지 항목을 입력하거나 기본 양식을 복사해 문자·메신저 상담 시 사진과 함께 붙여넣어 주세요.</p>
+      </div>
+
+      <div class="memo-layout">
+        <!-- 필수 4가지 체크 항목 설명 -->
+        <div>
+          <div class="memo-guide-list">
+            <div class="memo-guide-item">
+              <span>ITEM 01 — MATERIAL</span>
+              <strong>1. 제품이 어떤 것인지</strong>
+              <p>천연대리석(아트월/바닥), 인조대리석(싱크대 상판/아일랜드), 포세린·폴리싱·자기질 타일(현관/욕실/주방벽) 등 자재 종류</p>
+            </div>
+            <div class="memo-guide-item">
+              <span>ITEM 02 — REASON & CONDITION</span>
+              <strong>2. 어떠한 사유로 문의하시는지</strong>
+              <p>물건 낙하 찍힘, 실금(크랙) 발생, 모서리 깨짐, 타일 들뜸(배부름), 인테리어 철거 후 빈 공간 마감 등 현재 상태</p>
+            </div>
+            <div class="memo-guide-item">
+              <span>ITEM 03 — WORK TYPE</span>
+              <strong>3. 수리·보수인지 교체인지</strong>
+              <p>기존 자재를 살리는 정밀 조색 수리·보수, 파손된 부분만 뜯어내는 부분 교체, 신규 설치, 또는 사진 진단 후 결정</p>
+            </div>
+            <div class="memo-guide-item">
+              <span>ITEM 04 — LOCATION</span>
+              <strong>4. 지역이 어디인지</strong>
+              <p>방문할 시·구·동 (예: 서울 송파구 잠실동 / 경기 구리시 수택동 / 인천 연수구 송도동)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 인터랙티브 견적 메모장 & 복사/문자 전송 -->
+        <div class="memo-card">
+          <div class="memo-card-head">
+            <span>MYHOME REPAIR — ESTIMATE NOTE</span>
+            <small>작성 후 복사 또는 문자 전송</small>
+          </div>
+
+          <div class="field-group">
+            <label for="f-product">01. 제품(자재 및 위치)이 어떤 것인가요?</label>
+            <input type="text" id="f-product" placeholder="예: 주방 인조대리석 상판 / 현관 포세린 타일 600각">
+          </div>
+
+          <div class="field-group">
+            <label for="f-reason">02. 어떠한 사유로 수리·교체가 필요하신가요?</label>
+            <input type="text" id="f-reason" placeholder="예: 무거운 냄비를 떨어뜨려 모서리가 깨지고 금이 감">
+          </div>
+
+          <div class="field-group">
+            <label for="f-type">03. 수리·보수인지 교체·설치인지 선택해 주세요</label>
+            <select id="f-type">
+              <option value="사진 확인 후 수리·보수 / 교체 추천 희망">사진 확인 후 수리·보수 / 교체 추천 희망</option>
+              <option value="대리석 · 타일 수리 및 크랙 보수">대리석 · 타일 수리 및 크랙 보수</option>
+              <option value="파손 타일 · 대리석 부분 교체">파손 타일 · 대리석 부분 교체</option>
+              <option value="대리석 · 타일 신규 설치">대리석 · 타일 신규 설치</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="f-region">04. 지역이 어디인가요? (시 / 구 / 동)</label>
+            <input type="text" id="f-region" placeholder="예: 경기 남양주시 다산동 / 서울 강남구 역삼동">
+          </div>
+
+          <label style="display:block; font-size:11px; font-weight:700; letter-spacing:0.08em; margin-bottom:8px;">미리보기 (자동 생성 양식)</label>
+          <div class="preview-box" id="memo-preview">[마이홈 리페어 대리석 타일 견적 문의]
+1. 제품(자재/위치) : (미입력)
+2. 발생 사유 및 상태 : (미입력)
+3. 희망 작업(수리·보수/교체) : 사진 확인 후 수리·보수 / 교체 추천 희망
+4. 방문 지역 : (미입력)
+* 파손 부위 전체 사진 1장 + 근접 사진 1장을 함께 첨부합니다.</div>
+
+          <div class="action-row">
+            <button type="button" class="btn-editorial solid" id="copy-btn">견적 양식 복사하기</button>
+            <a href="#" class="btn-editorial ghost" id="sms-send-btn">문자로 사진·양식 보내기</a>
+          </div>
+          <div class="copy-status" id="copy-status"></div>
         </div>
       </div>
     </div>
@@ -904,28 +1074,66 @@
     </div>
   </section>
 
-  <!-- INQUIRY -->
-  <section class="inquiry-band">
-    <div class="eyebrow">CONTACT & ESTIMATE</div>
-    <h2>파손 부위 사진 한 장으로 바로 진단받으세요</h2>
-    <p>대리석 · 타일 수리, 보수, 부분 교체, 신규 설치 상담 — 연중무휴</p>
-    <div class="action-row" style="justify-content: center;">
-      <a href="tel:010-8145-5425" class="btn-editorial solid">CALL — 010.8145.5425</a>
-      <a href="sms:010-8145-5425?body=대리석/타일%20수리·교체%20사진%20견적%20문의합니다." class="btn-editorial ghost">SEND PHOTO (SMS)</a>
-    </div>
-  </section>
-
   <!-- FOOTER -->
   <footer class="footer">
-    <div><strong>CLASSIC RESTORATION LAB</strong> — 클래식 복원 연구소 (대리석 · 타일 수리 보수 교체 설치)</div>
-    <div>TEL. 010-8145-5425 · SEOUL / GYEONGGI / INCHEON · © 2026</div>
+    <div><strong>MYHOME REPAIR MARBLE & TILE</strong> — 마이홈 리페어 대리석 타일</div>
+    <div>SEOUL · GYEONGGI · INCHEON · ESTIMATE & RESTORATION STUDIO · © 2026</div>
   </footer>
 
   <!-- MOBILE BAR -->
   <div class="mobile-bar">
-    <a href="tel:010-8145-5425">CALL 010-8145-5425</a>
-    <a href="sms:010-8145-5425?body=안녕하세요.%20대리석/타일%20수리·교체%20견적%20문의드립니다.">PHOTO ESTIMATE</a>
+    <a href="#guide">상담 · 견적 방법</a>
+    <a href="#estimate-memo">견적 적어두기</a>
   </div>
+
+  <script>
+    (function () {
+      const fProduct = document.getElementById('f-product');
+      const fReason = document.getElementById('f-reason');
+      const fType = document.getElementById('f-type');
+      const fRegion = document.getElementById('f-region');
+      const preview = document.getElementById('memo-preview');
+      const copyBtn = document.getElementById('copy-btn');
+      const smsBtn = document.getElementById('sms-send-btn');
+      const status = document.getElementById('copy-status');
+
+      function buildText() {
+        const p = fProduct.value.trim() || '(예: 주방 인조대리석 상판 / 현관 타일)';
+        const r = fReason.value.trim() || '(예: 찍힘 파손 / 크랙 갈라짐)';
+        const t = fType.value;
+        const g = fRegion.value.trim() || '(예: 서울 송파구 / 경기 구리시)';
+
+        return `[마이홈 리페어 대리석 타일 견적 문의]
+1. 제품(자재/위치) : ${p}
+2. 발생 사유 및 상태 : ${r}
+3. 희망 작업(수리·보수/교체) : ${t}
+4. 방문 지역 : ${g}
+* 파손 부위 전체 사진 1장 + 근접 사진 1장을 함께 첨부합니다.`;
+      }
+
+      function updatePreview() {
+        const text = buildText();
+        preview.textContent = text;
+        smsBtn.href = 'sms:010-8145-5425?body=' + encodeURIComponent(text);
+      }
+
+      [fProduct, fReason, fType, fRegion].forEach(el => {
+        el.addEventListener('input', updatePreview);
+        el.addEventListener('change', updatePreview);
+      });
+
+      copyBtn.addEventListener('click', function () {
+        const text = buildText();
+        navigator.clipboard.writeText(text).then(function () {
+          status.textContent = '✓ 견적 양식이 복사되었습니다. 상담 창이나 문자에 붙여넣기 후 사진을 첨부해 주세요.';
+        }).catch(function () {
+          status.textContent = '양식 텍스트를 선택해 복사해 주세요.';
+        });
+      });
+
+      updatePreview();
+    })();
+  </script>
 
 </body>
 </html>
