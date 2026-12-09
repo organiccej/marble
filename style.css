@@ -1,0 +1,522 @@
+:root {
+  --nero-dark: #111317;
+  --nero-deep: #0a0b0e;
+  --bianco-bg: #faf9f6;
+  --bianco-card: #ffffff;
+  --stone-border: #e5e0d8;
+  --text-main: #1c1917;
+  --text-muted: #57534e;
+  --champagne: #d4af37;
+  --champagne-light: #f3e5ab;
+  --champagne-dark: #b48a1e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", sans-serif;
+  color: var(--text-main);
+  line-height: 1.6;
+  background: #ffffff;
+  padding-bottom: 64px;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 상단 고정 네비게이션 (네로 마블 톤) */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(17, 19, 23, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+  padding: 14px 0;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.12rem;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.logo-dot {
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(135deg, var(--champagne-light), var(--champagne));
+  transform: rotate(45deg);
+  display: inline-block;
+}
+
+.brand-logo small {
+  font-size: 0.7rem;
+  color: var(--champagne);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.nav-call-btn {
+  background: linear-gradient(135deg, #e6c767 0%, var(--champagne) 100%);
+  color: #111317;
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* 히어로 섹션 (네로 마블 결 텍스처 오버레이) */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 20% 20%, #232730 0%, var(--nero-dark) 55%, var(--nero-deep) 100%);
+  color: #ffffff;
+  padding: 72px 0 64px;
+  text-align: center;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.35);
+}
+
+/* 대리석 베인(결) 은은한 대각선 광택 효과 */
+.marble-vein-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: 
+    linear-gradient(118deg, transparent 36%, rgba(255, 255, 255, 0.045) 40%, rgba(212, 175, 55, 0.06) 41%, transparent 45%),
+    linear-gradient(245deg, transparent 58%, rgba(255, 255, 255, 0.035) 62%, transparent 66%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.badge-group {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e7e5e4;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.badge.highlight {
+  background: rgba(212, 175, 55, 0.16);
+  color: var(--champagne-light);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.05rem);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  margin-bottom: 18px;
+}
+
+.hero h1 .accent {
+  background: linear-gradient(90deg, #f3e5ab 0%, #d4af37 50%, #f3e5ab 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-sub {
+  color: #d6d3d1;
+  font-size: 1.04rem;
+  max-width: 630px;
+  margin: 0 auto 30px;
+}
+
+.hero-sub strong {
+  color: #ffffff;
+}
+
+.cta-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 26px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ebd17d 0%, var(--champagne) 100%);
+  color: #111317;
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.25);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-secondary {
+  background: var(--bianco-bg);
+  color: #111317;
+  border: 1px solid #e5e0d8;
+}
+
+.btn-outline-light {
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.trust-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 680px;
+  margin: 42px auto 0;
+  padding-top: 28px;
+  border-top: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.trust-item strong {
+  display: block;
+  font-size: 1.25rem;
+  color: var(--champagne-light);
+  font-weight: 900;
+}
+
+.trust-item span {
+  font-size: 0.85rem;
+  color: #a8a29e;
+}
+
+/* 공통 섹션 & 비앙코 마블 배경 */
+.section {
+  padding: 68px 0;
+}
+
+.marble-light-bg {
+  background-color: var(--bianco-bg);
+  background-image: 
+    linear-gradient(125deg, rgba(212, 175, 55, 0.03) 0%, transparent 45%, rgba(168, 162, 158, 0.05) 75%, transparent 100%);
+}
+
+.section-nero {
+  background: radial-gradient(circle at 80% 30%, #1e222b 0%, var(--nero-dark) 100%);
+  color: #ffffff;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sub-label {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--champagne-dark);
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+}
+
+.section-nero .sub-label {
+  color: var(--champagne);
+}
+
+.section-header h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.section-nero .section-header p {
+  color: #a8a29e;
+}
+
+/* 서비스 카드 그리드 (비앙코 화이트 + 상단 샴페인 골드 라인 포인트) */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.card {
+  position: relative;
+  background: var(--bianco-card);
+  border: 1px solid var(--stone-border);
+  border-top: 3px solid var(--champagne);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(28, 25, 23, 0.04);
+}
+
+.card-tag {
+  display: inline-block;
+  background: #f7f3e8;
+  color: #8c6a12;
+  border: 1px solid #e6d7ad;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--nero-dark);
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin-bottom: 16px;
+}
+
+.check-list {
+  list-style: none;
+  border-top: 1px solid #efece6;
+  padding-top: 14px;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #292524;
+  margin-bottom: 6px;
+}
+
+.check-list li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  font-size: 0.65rem;
+  top: 4px;
+  color: var(--champagne-dark);
+}
+
+/* 비교 테이블 */
+.compare-table-wrap {
+  overflow-x: auto;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 16px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.95rem;
+}
+
+.compare-table th {
+  background: rgba(255, 255, 255, 0.05);
+  color: #d6d3d1;
+}
+
+.compare-table .highlight-col {
+  background: rgba(212, 175, 55, 0.12);
+  color: var(--champagne-light);
+}
+
+/* 진행 단계 */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.step-item {
+  background: var(--bianco-bg);
+  border: 1px solid var(--stone-border);
+  border-radius: 10px;
+  padding: 22px 18px;
+}
+
+.step-num {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 900;
+  color: var(--champagne-dark);
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.step-item h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: var(--nero-dark);
+}
+
+.step-item p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* 출장 지역 */
+.region-box {
+  background: #ffffff;
+  border: 1px solid var(--stone-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.region-row {
+  padding: 14px 0;
+  border-bottom: 1px solid #efece6;
+}
+
+.region-row:last-child {
+  border-bottom: none;
+}
+
+.region-row strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--nero-dark);
+  margin-bottom: 4px;
+}
+
+.region-row span {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* 하단 CTA */
+.bottom-cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1c1f26 0%, var(--nero-dark) 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 58px 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.bottom-cta h2 {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.bottom-cta p {
+  color: #d6d3d1;
+  margin-bottom: 24px;
+}
+
+/* 푸터 */
+.footer {
+  background: var(--nero-deep);
+  color: #a8a29e;
+  text-align: center;
+  padding: 32px 0;
+  font-size: 0.84rem;
+}
+
+.footer-brand {
+  color: var(--champagne-light);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.copyright {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #78716c;
+}
+
+/* 모바일 하단 고정 독 */
+.mobile-dock {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  background: var(--nero-dark);
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.mobile-dock a {
+  flex: 1;
+  text-align: center;
+  padding: 16px 0;
+  font-weight: 800;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.dock-call {
+  background: linear-gradient(135deg, #ebd17d 0%, var(--champagne) 100%);
+  color: #111317;
+}
+
+.dock-sms {
+  background: #1c1f26;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .grid-2,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .mobile-dock {
+    display: flex;
+  }
+}
