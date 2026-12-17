@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마이홈 리페어 대리석 타일 | 시공 사례 아카이브</title>
+  <meta name="description" content="마이홈 리페어 대리석 타일 실제 현장 복원 및 부분 교체 아카이브. 천연·인조대리석 크랙 보수, 찍힘 복원, 타일 부분 교체, 신규 설치 사례." />
+  <link rel="canonical" href="https://organiccej.github.io/marble/marble-archive" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="마이홈 리페어 대리석 타일 | 시공 사례 아카이브" />
+  <meta property="og:description" content="전체 철거 없이 복원·부분 교체한 실제 현장 전·후 기록입니다." />
+  <meta property="og:image" content="https://organiccej.github.io/marble/assets/slide1.png" />
+  <meta property="og:url" content="https://organiccej.github.io/marble/marble-archive" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-ivory: #FFFEF2;
+      --bg-sand: #F6F5E8;
+      --bg-stone: #EBEADE;
+      --bg-dark: #252522;
+      --ink-main: #333333;
+      --ink-muted: #666660;
+      --accent-olive: #4E5340;
+      --hairline: rgba(51, 51, 51, 0.16);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--ink-main);
+      background-color: var(--bg-ivory);
+      line-height: 1.75;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+    }
+    .serif { font-family: 'Noto Serif KR', serif; font-weight: 500; }
+    .en-label { font-family: 'Cormorant Garamond', serif; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.85rem; color: var(--ink-muted); }
+
+    header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: rgba(255, 254, 242, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .nav-inner { max-width: 1240px; margin: 0 auto; padding: 15px 28px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--ink-main); text-decoration: none; display: flex; flex-direction: column; line-height: 1.2; }
+    .logo strong { font-family: 'Noto Serif KR', serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.03em; }
+    .logo span { font-size: 0.72rem; color: var(--ink-muted); letter-spacing: 0.06em; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { color: var(--ink-main); text-decoration: none; font-size: 0.88rem; }
+    .nav-cta { border: 1px solid var(--ink-main); padding: 7px 16px; font-size: 0.84rem !important; }
+    .nav-cta:hover { background: var(--bg-dark); color: var(--bg-ivory) !important; }
+
+    .archive-hero { margin-top: 68px; background: var(--bg-sand); border-bottom: 1px solid var(--hairline); padding: 64px 28px 52px; }
+    .container { max-width: 1180px; margin: 0 auto; }
+    .archive-hero h1 { font-family: 'Noto Serif KR', serif; font-size: clamp(1.7rem, 2.7vw, 2.35rem); font-weight: 500; line-height: 1.38; margin: 12px 0 14px; }
+    .archive-hero p { color: var(--ink-muted); font-size: 0.94rem; max-width: 620px; }
+
+    .filter-bar { background: var(--bg-ivory); border-bottom: 1px solid var(--hairline); padding: 16px 28px; position: sticky; top: 68px; z-index: 900; }
+    .filter-inner { max-width: 1180px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .filter-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-btn { padding: 8px 16px; border: 1px solid var(--hairline); background: var(--bg-ivory); color: var(--ink-main); font-family: inherit; font-size: 0.84rem; cursor: pointer; }
+    .filter-btn.active { background: var(--bg-dark); color: var(--bg-ivory); border-color: var(--bg-dark); }
+    .search-box { padding: 8px 14px; border: 1px solid var(--hairline); background: var(--bg-sand); font-family: inherit; font-size: 0.86rem; width: 230px; outline: none; }
+
+    section { padding: 68px 28px; border-bottom: 1px solid var(--hairline); }
+    .case-list { display: flex; flex-direction: column; gap: 52px; }
+    .case-card { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; padding-bottom: 52px; border-bottom: 1px solid var(--hairline); align-items: start; }
+    .case-card:last-child { border-bottom: none; padding-bottom: 0; }
+    .case-card.hidden { display: none; }
+
+    .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .photo-frame { position: relative; aspect-ratio: 4 / 3; background: var(--bg-stone); border: 1px solid var(--hairline); overflow: hidden; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-tag { position: absolute; top: 10px; left: 10px; padding: 3px 9px; font-size: 0.72rem; font-weight: 500; background: rgba(255, 254, 242, 0.92); color: var(--ink-main); border: 1px solid var(--hairline); }
+    .photo-tag.after { background: var(--bg-dark); color: var(--bg-ivory); border-color: var(--bg-dark); }
+
+    .case-info { border-top: 1px solid var(--ink-main); padding-top: 20px; }
+    .case-meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--accent-olive); font-weight: 500; margin-bottom: 10px; }
+    .case-info h2 { font-family: 'Noto Serif KR', serif; font-size: 1.28rem; font-weight: 500; line-height: 1.4; margin-bottom: 16px; }
+    .spec-rows { border-top: 1px solid var(--hairline); margin-bottom: 16px; }
+    .spec-row { display: grid; grid-template-columns: 92px 1fr; padding: 9px 0; border-bottom: 1px solid var(--hairline); font-size: 0.88rem; }
+    .spec-row span { color: var(--ink-muted); }
+    .spec-row strong { font-weight: 500; }
+    .case-desc { font-size: 0.9rem; color: var(--ink-muted); margin-bottom: 20px; }
+    .btn-dark { display: inline-block; background: var(--bg-dark); color: var(--bg-ivory); padding: 10px 20px; text-decoration: none; font-size: 0.85rem; border: 1px solid var(--bg-dark); }
+    .btn-dark:hover { background: transparent; color: var(--ink-main); }
+
+    footer { background: var(--bg-dark); color: #A3A299; padding: 52px 28px; font-size: 0.84rem; line-height: 1.8; }
+    .footer-inner { max-width: 1180px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-inner strong { color: var(--bg-ivory); font-weight: 500; }
+
+    @media (max-width: 960px) {
+      .case-card { grid-template-columns: 1fr; gap: 24px; }
+      .nav-links { display: none; }
+      .search-box { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <strong>마이홈 리페어 대리석 타일</strong>
+        <span>MY HOME REPAIR · MARBLE &amp; TILE ARCHIVE</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">메인 홈</a>
+        <a href="#cases">시공 사례</a>
+        <a href="index.html#quote" class="nav-cta">견적 적어두기</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="archive-hero">
+    <div class="container">
+      <span class="en-label">RESTORATION &amp; REPLACEMENT ARCHIVE</span>
+      <h1>대리석 · 타일<br>현장 복원 및 부분 교체 사례집</h1>
+      <p>전체 철거 없이 기존 석재의 결을 살려 복원하거나, 파손 부위만 정밀 컷팅해 부분 교체·신규 설치한 실제 작업 기록입니다.</p>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <div class="filter-btns">
+        <button type="button" class="filter-btn active" data-filter="all">전체 사례</button>
+        <button type="button" class="filter-btn" data-filter="marble-repair">대리석 수리·보수</button>
+        <button type="button" class="filter-btn" data-filter="tile-replace">타일 부분 교체</button>
+        <button type="button" class="filter-btn" data-filter="countertop">싱크대·아일랜드 상판</button>
+        <button type="button" class="filter-btn" data-filter="install">신규 설치</button>
+      </div>
+      <input type="text" id="searchInput" class="search-box" placeholder="검색 (예: 크랙, 현관, 상판)">
+    </div>
+  </div>
+
+  <section id="cases">
+    <div class="container">
+      <div class="case-list">
+
+        <article class="case-card" data-category="marble-repair" data-keyword="천연대리석 바닥 아트월 찍힘 크랙 보수 복원">
+          <div class="photo-pair">
+            <div class="photo-frame"><img src="assets/case1-before.jpg" alt="대리석 찍힘 복원 전" onerror="this.src='assets/slide1.png'"><span class="photo-tag">BEFORE</span></div>
+            <div class="photo-frame"><img src="assets/case1-after.jpg" alt="대리석 찍힘 복원 후" onerror="this.src='assets/slide2.png'"><span class="photo-tag after">AFTER</span></div>
+          </div>
+          <div class="case-info">
+            <div class="case-meta"><span>ARCHIVE NO. 01</span><span>MARBLE REPAIR</span></div>
+            <h2>천연대리석 바닥 찍힘 및 실금(크랙) 정밀 복원</h2>
+            <div class="spec-rows">
+              <div class="spec-row"><span>대상 제품</span><strong>천연대리석 바닥 · 아트월</strong></div>
+              <div class="spec-row"><span>발생 사유</span><strong>중량물 낙하 찍힘 및 크랙 발생</strong></div>
+              <div class="spec-row"><span>작업 구분</span><strong>수리 · 보수 (레진 성형 및 조색 연마)</strong></div>
+            </div>
+            <p class="case-desc">전용 석재 수지로 파손 깊이를 채우고 주변 베이스 색상과 베인(결)을 맞춰 자연스럽게 연마 마감했습니다.</p>
+            <a href="index.html#quote" class="btn-dark">이 사례와 비슷하게 견적 적어두기</a>
+          </div>
+        </article>
+
+        <article class="case-card" data-category="tile-replace" data-keyword="현관 욕실 포세린 폴리싱 타일 부분 교체">
+          <div class="photo-pair">
+            <div class="photo-frame"><img src="assets/case2-before.jpg" alt="현관 타일 교체 전" onerror="this.src='assets/slide2.png'"><span class="photo-tag">BEFORE</span></div>
+            <div class="photo-frame"><img src="assets/case2-after.jpg" alt="현관 타일 교체 후" onerror="this.src='assets/slide3.png'"><span class="photo-tag after">AFTER</span></div>
+          </div>
+          <div class="case-info">
+            <div class="case-meta"><span>ARCHIVE NO. 02</span><span>TILE REPLACEMENT</span></div>
+            <h2>현관 포세린 · 폴리싱 타일 파손 부분 교체</h2>
+            <div class="spec-rows">
+              <div class="spec-row"><span>대상 제품</span><strong>현관·욕실 바닥 타일</strong></div>
+              <div class="spec-row"><span>발생 사유</span><strong>완파 균열 및 들뜸(배부름)</strong></div>
+              <div class="spec-row"><span>작업 구분</span><strong>부분 교체 (정밀 컷팅 후 압착 재시공)</strong></div>
+            </div>
+            <p class="case-desc">주변 타일 손상 없이 파손된 장수만 철거하고 수평·단차에 맞춰 교체한 뒤 줄눈을 복구했습니다.</p>
+            <a href="index.html#quote" class="btn-dark">이 사례와 비슷하게 견적 적어두기</a>
+          </div>
+        </article>
+
+        <article class="case-card" data-category="countertop" data-keyword="싱크대 아일랜드 인조대리석 상판 갈라짐 크랙 보수">
+          <div class="photo-pair">
+            <div class="photo-frame"><img src="assets/case3-before.jpg" alt="싱크대 상판 보수 전" onerror="this.src='assets/slide3.png'"><span class="photo-tag">BEFORE</span></div>
+            <div class="photo-frame"><img src="assets/case3-after.jpg" alt="싱크대 상판 보수 후" onerror="this.src='assets/slide4.png'"><span class="photo-tag after">AFTER</span></div>
+          </div>
+          <div class="case-info">
+            <div class="case-meta"><span>ARCHIVE NO. 03</span><span>COUNTERTOP REPAIR</span></div>
+            <h2>주방 싱크대 · 아일랜드 인조대리석 갈라짐 보수</h2>
+            <div class="spec-rows">
+              <div class="spec-row"><span>대상 제품</span><strong>주방 인조대리석 상판</strong></div>
+              <div class="spec-row"><span>발생 사유</span><strong>열충격 및 하중으로 인한 크랙</strong></div>
+              <div class="spec-row"><span>작업 구분</span><strong>수리 · 보수 (접합 보강 및 샌딩 광택)</strong></div>
+            </div>
+            <p class="case-desc">크랙 구간을 보강 접합하고 표면 샌딩과 광택 복원으로 이음새를 최소화했습니다.</p>
+            <a href="index.html#quote" class="btn-dark">이 사례와 비슷하게 견적 적어두기</a>
+          </div>
+        </article>
+
+        <article class="case-card" data-category="install" data-keyword="창틀 젠다이 문지방 대리석 신규 설치">
+          <div class="photo-pair">
+            <div class="photo-frame"><img src="assets/case4-before.jpg" alt="대리석 신규 설치 전" onerror="this.src='assets/slide4.png'"><span class="photo-tag">BEFORE</span></div>
+            <div class="photo-frame"><img src="assets/case4-after.jpg" alt="대리석 신규 설치 후" onerror="this.src='assets/slide1.png'"><span class="photo-tag after">AFTER</span></div>
+          </div>
+          <div class="case-info">
+            <div class="case-meta"><span>ARCHIVE NO. 04</span><span>NEW INSTALLATION</span></div>
+            <h2>창틀 · 젠다이 · 문지방 대리석 신규 설치 마감</h2>
+            <div class="spec-rows">
+              <div class="spec-row"><span>대상 제품</span><strong>천연 · 인조대리석 마감재</strong></div>
+              <div class="spec-row"><span>발생 사유</span><strong>리모델링 및 구조 변경 후 마감</strong></div>
+              <div class="spec-row"><span>작업 구분</span><strong>신규 설치 (실측 재단 및 줄눈·실리콘 마감)</strong></div>
+            </div>
+            <p class="case-desc">현장 치수에 맞게 정밀 재단하여 수평 세팅 후 방수 실리콘과 줄눈으로 깔끔하게 마감했습니다.</p>
+            <a href="index.html#quote" class="btn-dark">이 사례와 비슷하게 견적 적어두기</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>마이홈 리페어 대리석 타일</strong> | 대리석 · 타일 수리 보수 교체 설치 아카이브</div>
+      <div>&copy; 2026 MY HOME REPAIR. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const searchInput = document.getElementById('searchInput');
+    const cards = document.querySelectorAll('.case-card');
+
+    function applyFilter() {
+      const activeBtn = document.querySelector('.filter-btn.active');
+      const category = activeBtn ? activeBtn.getAttribute('data-filter') : 'all';
+      const keyword = searchInput.value.trim().toLowerCase();
+
+      cards.forEach(card => {
+        const matchCat = category === 'all' || card.getAttribute('data-category') === category;
+        const matchKey = !keyword || (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase().includes(keyword);
+        card.classList.toggle('hidden', !(matchCat && matchKey));
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilter();
+      });
+    });
+    searchInput.addEventListener('input', applyFilter);
+  </script>
+</body>
+</html>
