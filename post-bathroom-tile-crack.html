@@ -14,7 +14,7 @@
   <meta property="og:title" content="화장실 타일 깨짐, 원인과 고치는 방법" />
   <meta property="og:description" content="화장실 타일이 깨지는 이유 4가지와 두드려서 확인하는 방법, 한 장만 교체할 때의 작업 순서, 전체를 뜯어야 하는 경우를 정리했습니다." />
   <meta property="og:url" content="https://organiccej.github.io/marble/post-bathroom-tile-crack.html" />
-  <meta property="og:image" content="https://organiccej.github.io/marble/assets/tile-repair.png" />
+  <meta property="og:image" content="https://organiccej.github.io/marble/assets/hook-post-bathroom-tile-crack-og.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -26,7 +26,7 @@
       "@type": "BlogPosting",
       "headline": "화장실 타일 깨짐, 원인과 고치는 방법",
       "description": "화장실 타일이 깨지는 이유 4가지와 두드려서 확인하는 방법, 한 장만 교체할 때의 작업 순서, 전체를 뜯어야 하는 경우를 정리했습니다.",
-      "image": "https://organiccej.github.io/marble/assets/tile-repair.png",
+      "image": "https://organiccej.github.io/marble/assets/hook-post-bathroom-tile-crack-og.jpg",
       "datePublished": "2026-12-22",
       "dateModified": "2026-12-22",
       "author": {
@@ -702,6 +702,22 @@
     .plain-card p { margin: 0; font-size: 0.93rem; color: var(--ink-sub); }
   </style>
 <style>.others a { display: inline-block; padding: 8px 6px; text-decoration: underline; text-underline-offset: 3px; }</style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -720,6 +736,7 @@
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">타일 보수</a> &gt; <a href="marble-archive.html">타일 글</a></nav>
       <h1>화장실 타일 깨짐, 원인과 고치는 방법</h1>
       <p class="date"><time datetime="2026-12-22">2026.12.22</time> 올댓 리페어</p>
+      <figure class="hook-fig"><span class="hook"><img src="assets/hook-post-bathroom-tile-crack.jpg" alt="화장실 타일 깨짐 금 간 타일 왜 깨질까?" fetchpriority="high" /><video data-src="assets/hook-post-bathroom-tile-crack.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></figure>
       <p class="answer">한두 장만 깨졌고 주변에서 빈 소리가 나지 않으면 그 장만 교체하면 됩니다. 여러 장이 솟았거나 물이 새면 타일보다 바탕과 방수를 먼저 확인해야 합니다.</p>
       <h2>먼저 다치지 않게 하세요</h2>
       <p>깨진 타일 모서리는 유리처럼 날카롭습니다. 조각이 떨어질 것 같으면 넓은 테이프로 덮어 두고, 바닥이라면 맨발로 밟지 않게 막아 두세요. 바닥 금에는 물이 들어가지 않게 하는 것이 좋습니다.</p>
@@ -772,5 +789,20 @@
     <p class="others" style="margin: 14px 0 0;">올댓 리페어의 다른 작업<br /><a href="https://organiccej.github.io/doorlock/">도어락·비디오폰</a> <a href="https://organiccej.github.io/deckstudio/">데크 수리</a> <a href="https://organiccej.github.io/">볼라드·주차 안전바</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-7724-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>
